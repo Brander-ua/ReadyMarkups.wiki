@@ -15,9 +15,8 @@
 
 ## Example 3
 
-If your markup consist from multiple Z layer, you need write separate it with 'Z' separator. Example (Tile2 above Tile1):
+If your markup consist from multiple Z layer, you need go from deepest and separate each with 'Z' separator. Example (Tile2 above Tile1):
 
 ![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/3.png)
 
-
-
+HTileEZHTileEMarkup
