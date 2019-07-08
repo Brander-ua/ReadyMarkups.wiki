@@ -1,3 +1,5 @@
+Start naming from left edge of your component.
+
 ## Example 1 (V2HTilesEMarkup)
 
 ![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/1.gif)
