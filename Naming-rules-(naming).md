@@ -19,4 +19,4 @@ If your markup consist from multiple Z layer, you need go from deepest and separ
 
 ![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/3.png)
 
-HTileEZHTileEMarkup
+HTileCZHTileEMarkup (tile1 centered, tile2 edged and above tile1).
