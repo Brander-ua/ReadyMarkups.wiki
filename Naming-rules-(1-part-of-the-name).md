@@ -1,4 +1,4 @@
-1. Move from left edge of your component
+1. Start moving from left edge of your component
 2. Write all vertical views (example: **V2**)
 3. If it only 1 vertical view name it **H** (instead of V1) (example: **H**)
 4. Move right and repeat from step 2, until you reach right edge of your component (example **V2V2**)
