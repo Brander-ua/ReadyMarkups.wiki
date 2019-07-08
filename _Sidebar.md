@@ -7,4 +7,4 @@
 
 # Naming rules
 
-[aaaa](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Numeration/1.png)
+* [Numeration](https://github.com/Brander-ua/ReadyMarkups/wiki/Naming-rules-(numeration))
