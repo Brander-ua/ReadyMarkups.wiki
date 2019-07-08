@@ -7,7 +7,7 @@
 
 # Naming rules
 
-Step for name creation
+Steps for name creation:
 
 1. [Numerate](https://github.com/Brander-ua/ReadyMarkups/wiki/Naming-rules-(naming)) your tiles
 2. Create [1st part](https://github.com/Brander-ua/ReadyMarkups/wiki/Naming-rules-(1-part-of-the-name)) of the name (example: **V2H**)
