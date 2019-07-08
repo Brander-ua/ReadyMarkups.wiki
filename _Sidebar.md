@@ -8,5 +8,5 @@
 ## Naming rules
 
 * [Numeration](https://github.com/Brander-ua/ReadyMarkups/wiki/Naming-rules-(numeration))
-* [Naming](https://github.com)
+* [Naming](https://github.com/Brander-ua/ReadyMarkups/wiki/Naming-rules-(naming))
 * [Details](https://github.com/Brander-ua/ReadyMarkups/wiki/Naming-rules-(details))
