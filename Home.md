@@ -14,3 +14,4 @@ Step for name creation
 3. Add 'Tile' / 'Tiles' part (example: V2H**Tiles**)
 4. Add [2nd part](https://github.com/Brander-ua/ReadyMarkups/wiki/Naming-rules-(details)) of the name - short characteristic of each tile (example: V2HTiles**1E2E3Cy**)
 5. If your markup composed from multiple **Z** layer, you need go from deepest to top and separate each with Z symbol. ([example](https://github.com/Brander-ua/ReadyMarkups/wiki/Naming-rules-(Z-layers-example)): HTileC**Z**HTileE - Tile2 above Tile1)
+6. Add 'Markup' part (example: V2HTilesE**Markup**)
