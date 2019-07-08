@@ -1,9 +1,6 @@
-## Example 1
+## Example 1 (V2HTilesEMarkup)
 
-![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/1.1.png)
-![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/1.2.png)
-![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/1.3.png)
-![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/1.4.png)
+![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/1.gif)
 
 ## Example 2
 
