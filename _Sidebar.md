@@ -9,4 +9,4 @@
 
 * [Numeration](https://github.com/Brander-ua/ReadyMarkups/wiki/Naming-rules-(numeration))
 * [Naming](https://github.com)
-* [Details](https://github.com)
+* [Details](https://github.com/Brander-ua/ReadyMarkups/wiki/Naming-rules-(details))
