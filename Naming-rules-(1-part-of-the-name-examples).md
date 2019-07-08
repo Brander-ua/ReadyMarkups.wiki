@@ -8,8 +8,6 @@
 
 ## Example 3 (HTileCZHTileEMarkup)
 
-If your markup composed from multiple Z layer, you need go from deepest and separate each with 'Z' separator. Example (Tile2 above Tile1):
-
 ![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/3.png)
 
 HTileC**Z**HTileEMarkup (Tile1 centered, Tile2 edged and above Tile1).
