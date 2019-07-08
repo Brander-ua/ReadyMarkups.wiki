@@ -6,7 +6,7 @@
 
 ![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/2.gif)
 
-## Example 3
+## Example 3 (HTileCZHTileEMarkup)
 
 If your markup composed from multiple Z layer, you need go from deepest and separate each with 'Z' separator. Example (Tile2 above Tile1):
 
