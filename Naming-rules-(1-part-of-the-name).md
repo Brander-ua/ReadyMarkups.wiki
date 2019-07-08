@@ -7,11 +7,11 @@
 5. If name contain multiple **H** or **V** symbols, you can replace it with single **H** or **V** symbol and number of repeats (example: **HHH** -> **H3**, **HHV** -> **H2V**)
 6. If your markup composed from multiple Z layer, you need go from deepest to top and separate each with **Z** symbol. (example: HTileC**Z**HTileEMarkup - Tile2 above Tile1)
 
-## Example 1 (V2HTilesEMarkup)
+## Example 1 (V2H)
 
 ![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/1.gif)
 
-## Example 2 (H3Tiles1C2E3CMarkup)
+## Example 2 (H3)
 
 ![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/2.gif)
 
