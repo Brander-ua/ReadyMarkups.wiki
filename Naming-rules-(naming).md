@@ -7,3 +7,17 @@
 
 ## Example 2
 
+![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/2.1.png)
+![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/2.2.png)
+![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/2.3.png)
+![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/2.4.png)
+![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/2.5.png)
+
+## Example 3
+
+If your markup consist from multiple Z layer, you need write separate it with 'Z' separator. Example (Tile2 above Tile1):
+
+![](https://github.com/Brander-ua/ReadyMarkups/blob/master/ReadyMarkups/Resources/Images/Naming/Names/3.png)
+
+
+
