@@ -3,4 +3,4 @@
 3. Move down if possible, set next number. 
 4. If moving down is impossible than go top and make 2 step.
 
-[example](https://github.com/Brander-ua/ReadyMarkups/wiki/Naming-rules-(numeration))
+* [example](https://github.com/Brander-ua/ReadyMarkups/wiki/Naming-rules-(numeration))
